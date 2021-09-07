@@ -12,6 +12,7 @@ The Due follows the 1.0 pinout:
 * **IOREF**: allows an attached shield with the proper configuration to adapt to the voltage provided by the board. This enables shield compatibility with a 3.3V board like the Due and AVR-based boards which operate at 5V.
 * An unconnected pin, reserved for future use.
 
+# Pinout
 ![Pinout](https://content.arduino.cc/assets/Pinout-Due_latest.png)
 Download the full pinout diagram as PDF [here](https://content.arduino.cc/assets/Pinout-Due_latest.pdf).
 
