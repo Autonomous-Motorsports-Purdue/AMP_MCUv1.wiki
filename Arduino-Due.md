@@ -13,6 +13,7 @@ The Due follows the 1.0 pinout:
 * An unconnected pin, reserved for future use.
 
 ![Pinout](https://content.arduino.cc/assets/Pinout-Due_latest.png)
+Download the full pinout diagram as PDF [here](https://content.arduino.cc/assets/Pinout-Due_latest.pdf).
 
 # Power
 The Arduino Due can be powered via the USB connector or with an external power supply. The power source is selected automatically.
