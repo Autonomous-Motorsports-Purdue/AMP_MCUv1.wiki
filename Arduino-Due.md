@@ -38,4 +38,16 @@ The Native USB port is connected to the SAM3X. It allows for serial (CDC) commun
 
 The Native USB port can also act as a USB host for connected peripherals such as mice, keyboards, and smartphones. To use these features, see the [USBHost reference pages](https://www.arduino.cc/en/Reference/USBHost).
 
-The SAM3X also supports TWI and SPI communication. The Arduino software includes a Wire library to simplify use of the TWI bus; see [documentation for details](https://www.arduino.cc/en/Reference/Wire).[For SPI communication, use the SPI library](https://www.arduino.cc/en/Reference/SPI).
+The SAM3X also supports TWI and SPI communication. The Arduino software includes a Wire library to simplify use of the TWI bus; see [documentation for details](https://www.arduino.cc/en/Reference/Wire). [For SPI communication, use the SPI library](https://www.arduino.cc/en/Reference/SPI).
+
+# Programming
+The Due can be programmed with the Arduino [Arduino Software](https://www.arduino.cc/en/Main/Software) (IDE). For details, see thereference and tutorials.
+
+Uploading sketches to the SAM3X is different than the AVR microcontrollers found in other Arduino boards because the flash memory needs to be erased before being re-programmed. Upload to the chip is managed by ROM on the SAM3X, which is run only when the chip's flash memory is empty.
+
+![Arduino Due clarifying programming vs serial ports](https://www.arduino.cc/en/uploads/Main/DueUSBPorts.jpg)
+
+Either of the USB ports can be used for programming the board, though it is recommended to use the Programming port due to the way the erasing of the chip is handled :
+
+* Programming port: To use this port, select "Arduino Due (ProgrammingPort)" as your board in the Arduino IDE. Connect the Due's programming port (the one closest to the DC power jack) to your computer. The programming port uses the 16U2 as a USB-to-serial chip connected to the first UART of the SAM3X (RX0 and TX0). The 16U2 has two pins connected to the Reset and Erase pins of the SAM3X. Opening and closing the Programming port connected at 1200bps triggers a “hard erase” procedure of the SAM3X chip, activating the Erase and Reset pins on the SAM3X before communicating with the UART. This is the recommended port for programming the Due. It is more reliable than the "soft erase" that occurs on the Native port, and it should work even if the main MCU has crashed.
+* Native port: To use this port, select "Arduino Due (NativeUSBPort)" as your board in the Arduino IDE. The Native USB port is connected directly to the SAM3X. Connect the Due's Native USB port (the one closest to the reset button) to your computer. Opening and closing the Native port at 1200bps triggers a 'soft erase' procedure: the flash memory is erased and the board is restarted with the bootloader. If the MCU crashed for some reason it is likely that the soft erase procedure won't work as this procedure happens entirely in software on the SAM3X. Opening and closing the native port at a different baudrate will not reset the SAM3X.
