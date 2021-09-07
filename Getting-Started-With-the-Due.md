@@ -19,8 +19,8 @@ If you are using the Arduino IDE version 1.6.2 or newer you need to install the 
 
 -   No driver installation is necessary on OSX. Depending on the version of the OS you're running, you may get a dialog box asking you if you wish to open the "Network Preferences". Click the "Network Preferences..." button, then click "Apply". The Due will show up as "Not Configured", but it is still working. You can quit the System Preferences.
 
-### Windows (tested on XP and 7)
-
+### Windows
+(tested on xp and 7)
 -   Download the Windows version of the Arduino software. When the download finishes, unzip the downloaded file. Make sure to preserve the folder structure.
 
 -   Connect the Due to your computer with a USB cable via the *Programming* port.
