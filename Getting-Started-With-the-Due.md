@@ -1,25 +1,25 @@
-### Getting Started
+## Getting Started
 The [Arduino Due](https://store.arduino.cc/due) is a microcontroller board based on the [Atmel SAM3X8E ARM Cortex-M3 CPU](http://www.atmel.com/Images/Atmel-11057-32-bit-Cortex-M3-Microcontroller-SAM3X-SAM3A_Datasheet.pdf). It is the first Arduino board based on a 32-bit ARM core microcontroller.
 
 The Arduino Due is programmed using the [Arduino Software (IDE)](https://www.arduino.cc/en/Main/Software), our Integrated Development Environment common to all our boards and running both [online](https://create.arduino.cc/editor?_gl=1*y80qrz*_ga*NjcwMzYyMTc3LjE2MzA5NTcxMzM.*_ga_NEXN8H46L5*MTYzMDk4MTg4NS4yLjEuMTYzMDk4MjM4MC4w) and offline. For more information on how to get started with the Arduino Software visit the [Getting Started page](https://www.arduino.cc/en/Guide/HomePage).
 
-### Use your Arduino Due on the Arduino Desktop IDE
+## Use your Arduino Due on the Arduino Desktop IDE
 
 If you want to program your Arduino Due while offline you need to install the [Arduino Desktop IDE](https://www.arduino.cc/en/Main/Software) and add the Atmel SAMD Core to it. This simple procedure is done selecting **Tools menu**, then **Boards** and last **Boards Manager**, as documented in the [Arduino Boards Manager](https://www.arduino.cc/en/Guide/Cores) page.
 
 Attach the USB micro side of the USB cable to the Due's *Programming* port (this is the port closer to the DC power connector). To upload a sketch, choose **Arduino Due (Programming port)** from the **Tools > Board** menu in the Arduino IDE, and select the correct serial port from the **Tools > Serial Port** menu.
 
-#### Installing the Arduino Sam Boards core
+## Installing the Arduino Sam Boards core
 
 If you are using the Arduino IDE version 1.6.2 or newer you need to install the core that supports the Arduino Due. Please follow [this guide](https://www.arduino.cc/en/Guide/Cores) to install the new core.
 
-#### Installing Drivers for the Due
+## Installing Drivers for the Due
 
-##### OSX
+### OSX
 
 -   No driver installation is necessary on OSX. Depending on the version of the OS you're running, you may get a dialog box asking you if you wish to open the "Network Preferences". Click the "Network Preferences..." button, then click "Apply". The Due will show up as "Not Configured", but it is still working. You can quit the System Preferences.
 
-##### Windows (tested on XP and 7)
+### Windows (tested on XP and 7)
 
 -   Download the Windows version of the Arduino software. When the download finishes, unzip the downloaded file. Make sure to preserve the folder structure.
 
@@ -53,11 +53,11 @@ If you are using the Arduino IDE version 1.6.2 or newer you need to install the 
 
 ![Win7DueInstall 4](https://www.arduino.cc/wiki/static/bd6a964abbf604c82a9093254fc8735e/5a190/Win7DueInstall_4.png "Win7DueInstall 4")
 
-##### Linux
+### Linux
 
 -   No driver installation is necessary for Linux.
 
-#### Select your board and port
+## Select your board and port
 
 The uploading process on the Arduino Due works the same as other boards from a user's standpoint. It is recommended to use the *Programming* port for uploading sketches, though you can upload sketches on either of the USB ports.
 
@@ -69,7 +69,7 @@ For uploading with the *Programming* port follow this steps:
 
 -   Under the "Tools > Boards" menu select "Arduino Due (Programming port)"
 
-#### Open your first sketch
+## Open your first sketch
 
 Everything is now ready to upload your first sketch. Go to File on the Arduino Software (IDE) and open the Examples tree; select **01\. Basic** and then **Blink**
 
@@ -77,17 +77,17 @@ Everything is now ready to upload your first sketch. Go to File on the Arduino S
 
 This sketch just flashes the built in LED connected to Digital pin 13 at one second pace for on and off, but it is very useful to practice the loading of a sketch into the Arduino Software (IDE) and the Upload to the connected board.
 
-#### Upload the program
+## Upload the program
 
 Press the second round icon from left on the top bar of the Arduino Software (IDE) or press **Ctrl+U** or select the menu **Sketch** and then **Upload**.
 
 ![101 Upload](https://www.arduino.cc/wiki/static/6c7f8260ccd42f2501394ee212426cb7/008e2/101_Upload.png "101 Upload")
 
-#### Learn more on the Desktop IDE
+## Learn more on the Desktop IDE
 
 [See this tutorial](https://create.arduino.cc/projecthub/Arduino_Genuino/getting-started-with-the-arduino-software-ide-623be4) for a generic guide on the Arduino IDE with a few more infos on the Preferences, the Board Manager, and the Library Manager.
 
 You have successfully set up your 101 board and uploaded your first sketch. You are ready to move on with our tutorials and projects: choose your next destination below.
 
-### More
+## More
 This page is mostly a shortened version of Arduino's official getting started with DUE. More info and the official site can be found [here](https://www.arduino.cc/en/Guide/ArduinoDue).
