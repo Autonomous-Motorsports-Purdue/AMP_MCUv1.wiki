@@ -1,4 +1,4 @@
-# Getting Started
+### Getting Started
 The [Arduino Due](https://store.arduino.cc/due) is a microcontroller board based on the [Atmel SAM3X8E ARM Cortex-M3 CPU](http://www.atmel.com/Images/Atmel-11057-32-bit-Cortex-M3-Microcontroller-SAM3X-SAM3A_Datasheet.pdf). It is the first Arduino board based on a 32-bit ARM core microcontroller.
 
 The Arduino Due is programmed using the [Arduino Software (IDE)](https://www.arduino.cc/en/Main/Software), our Integrated Development Environment common to all our boards and running both [online](https://create.arduino.cc/editor?_gl=1*y80qrz*_ga*NjcwMzYyMTc3LjE2MzA5NTcxMzM.*_ga_NEXN8H46L5*MTYzMDk4MTg4NS4yLjEuMTYzMDk4MjM4MC4w) and offline. For more information on how to get started with the Arduino Software visit the [Getting Started page](https://www.arduino.cc/en/Guide/HomePage).
@@ -89,9 +89,5 @@ Press the second round icon from left on the top bar of the Arduino Software (ID
 
 You have successfully set up your 101 board and uploaded your first sketch. You are ready to move on with our tutorials and projects: choose your next destination below.
 
-# Pinout PDF
-![Pinout](https://content.arduino.cc/assets/Pinout-Due_latest.png)
-[Arduino Due Pinout PDF](https://content.arduino.cc/assets/Pinout-Due_latest.pdf)
-
-# More
+### More
 This page is mostly a shortened version of Arduino's official getting started with DUE. More info and the official site can be found [here](https://www.arduino.cc/en/Guide/ArduinoDue).
